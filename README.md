@@ -27,6 +27,8 @@
 Terraform успешно создал четыре ресурса
 
 Результат проверки на ВМ: команда `hostname` вывела `hw4-test-vm`, а `ip -brief address` показала сетевой интерфейс `eth0` с адресом `10.10.0.24/24`.
+<img width="1283" height="762" alt="{7C033A02-0CB1-42A5-A9C4-CC8173326BC1}" src="https://github.com/user-attachments/assets/9b0d23e3-6084-4239-91ec-ecb8677c3b61" />
+
 
 ## Воспроизведение через Terraform
 
