@@ -24,13 +24,6 @@
 
 ## Подтверждение выполнения
 
-- [Вход в консоль Yandex Cloud](screenshots/console.png)
-- [Созданная сеть](screenshots/network.png)
-- [Созданная подсеть](screenshots/subnet.png)
-- [Виртуальная машина и её сетевые настройки](screenshots/vm.png)
-- [Группа безопасности](screenshots/security.png)
-- [Результат terraform apply и SSH-подключения](screenshots/ssh.png)
-
 Terraform успешно создал четыре ресурса
 
 Результат проверки на ВМ: команда `hostname` вывела `hw4-test-vm`, а `ip -brief address` показала сетевой интерфейс `eth0` с адресом `10.10.0.24/24`.
